@@ -25,7 +25,7 @@ public class GameCharacter {
         return newGuardian;
     }
     private static void initGuardian(GameCharacter characterToInit){
-        characterToInit.setCharacterType(CharacterType.Guardian);
+        characterToInit.setCharacterType(CharacterType.GUARDIAN);
         characterToInit.setHp(100);
         characterToInit.setDefense(25);
         characterToInit.setAttack(33);
@@ -40,7 +40,7 @@ public class GameCharacter {
         return newArcher;
     }
     private static void initArcher(GameCharacter characterToInit){
-        characterToInit.setCharacterType(CharacterType.Archer);
+        characterToInit.setCharacterType(CharacterType.ARCHER);
         characterToInit.setHp(55);
         characterToInit.setDefense(12);
         characterToInit.setAttack(30);

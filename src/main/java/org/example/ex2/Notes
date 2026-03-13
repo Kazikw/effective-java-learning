@@ -1,0 +1,4 @@
+Using builder is more flexible than normal constructors.
+The parameters are easier to read because we use onley a few of them.
+Also it is more safe than JavaBeans;
+We can guarantee that the object is transactional isted of javabean
